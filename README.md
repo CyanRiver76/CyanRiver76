@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hello there, I'm CyanRiver76
 
-<!--
-**CyanRiver76/CyanRiver76** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Android developer · Always learning something new
 
-Here are some ideas to get you started:
+> Greetings! Shipping small and often • Python & Flask • mechanical keyboards 🛰️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm up to
+
+- 🧪 Exploring open source
+- 🔨 Building a home lab setup
+- 📚 Learning Rust and Bash
+
+### Languages
+
+- Native Spanish, conversational Lithuanian
+
+### Curious about
+
+- web performance
+- clean code
+- developer tooling
